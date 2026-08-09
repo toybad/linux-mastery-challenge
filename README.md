@@ -1,1 +1,9 @@
 # linux-mastery-challenge
+
+#Day 01: file-navigation 
+#Phase 2 - Permissions, Ownership & Security | Day 6 of 30 
+#Commands covered today See commands.md for all 10 commands with syntax and my own explanation of what each one does and when I would reach for it. 
+#What I practiced Short description of the practice drill in my own words: what the task was, and how I approached it. 
+#What surprised me One honest sentence on something I did not expect, or a mistake I made and how I fixed it. 
+#Evidence Screenshot or terminal transcript of the drill in evidence/. 
+#Related Previous day: ../day-05-links-checkpoint/ Next day: ../day-07-ownership/
